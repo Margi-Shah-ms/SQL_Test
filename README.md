@@ -1,4 +1,4 @@
-video link here: https://drive.google.com/file/d/1JyITxm9xGqLm3fITqMIIgcgYv-U06RoF/view?usp=sharing
+video link here: https://drive.google.com/file/d/1rmKBAjVIKTNKr001lCuinRu6o60dwqM9/view?usp=sharing
 # Smart Library Management System
 
 ## Project Overview
